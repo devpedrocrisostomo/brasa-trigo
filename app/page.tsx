@@ -1,13 +1,12 @@
 import type { Metadata } from 'next';
 import { Bricolage_Grotesque } from 'next/font/google';
 import { DemoBar, DemoFoot } from '@/components/DemoBar';
-import { Arrow, Chat, Check } from '@/components/Icons';
-import { exemplo, waDemo } from '@/lib/exemplos';
+import { Arrow, Check } from '@/components/Icons';
+import { exemplo } from '@/lib/exemplos';
 import './style.css';
 
 const font = Bricolage_Grotesque({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800'], variable: '--f-bt', display: 'swap' });
 const ex = exemplo('hamburgueria');
-const wa = waDemo(ex.nicheMsg);
 /** O botão de pedido abre o cardápio digital de demonstração da PC Pages (mesma marca fictícia). */
 const cardapio = 'https://pc-pages.vercel.app/demo/cardapio';
 
@@ -81,7 +80,6 @@ export default function BrasaTrigo() {
           <p className="bt-lead">Escolha no cardápio digital, envie o pedido em dois toques e receba em casa em até 40 minutos. Sem taxa de aplicativo.</p>
           <div className="bt-actions">
             <a className="bt-btn" href={cardapio} data-track="cardapio-exemplo-hamburgueria-hero">Ver cardápio e pedir <Arrow size={18} /></a>
-            <a className="bt-ghost" href={wa} target="_blank" rel="noopener noreferrer" data-track="whatsapp-exemplo-hamburgueria-hero"><Chat size={20} /> Falar no WhatsApp</a>
           </div>
           <ul className="bt-chips"><li><Check size={16} /> Delivery próprio</li><li><Check size={16} /> Retirada no balcão</li><li><Check size={16} /> QR code na mesa</li></ul>
         </div>
@@ -165,12 +163,10 @@ export default function BrasaTrigo() {
         </div>
         <div className="bt-cta-actions">
           <a className="bt-btn bt-btn-light" href={cardapio} data-track="cardapio-exemplo-hamburgueria-final">Fazer meu pedido <Arrow size={18} /></a>
-          <a className="bt-ghost bt-ghost-light" href={wa} target="_blank" rel="noopener noreferrer" data-track="whatsapp-exemplo-hamburgueria-final"><Chat size={20} /> WhatsApp</a>
         </div>
       </div></section>
     </main>
 
     <DemoFoot ex={ex} />
-    <a className="bt-float-wa" href={wa} target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" data-track="whatsapp-exemplo-hamburgueria-flutuante"><Chat size={28} /></a>
   </div>;
 }
