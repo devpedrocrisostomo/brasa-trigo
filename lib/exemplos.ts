@@ -1,15 +1,18 @@
 /* Páginas de exemplo da PC Pages. Todas as marcas são fictícias. */
 
-export const PCP_WHATSAPP = '5585991376560';
+/** Compra da página de vendas da PC Pages (checkout na Cakto, plano Essencial). */
+export const COMPRAR_PAGINA = 'https://pay.cakto.com.br/9ak3jsx_1456721';
 
-export const waDemo = (nicho: string) =>
-  `https://wa.me/${PCP_WHATSAPP}?text=${encodeURIComponent(`Olá, Pedro! Vi o exemplo de página para ${nicho} no site da PC Pages e quero uma assim para o meu negócio.`)}`;
+/** Botões do negócio fictício: abrem o WhatsApp com a mensagem pronta e sem número, como demonstração.
+ *  Na página real, aqui entra o número do cliente. */
+export const waDemo = (_nicho?: string) =>
+  `https://wa.me/?text=${encodeURIComponent('Olá! Vim pela página e quero mais informações.')}`;
 
 export type Exemplo = {
   slug: string;
   brand: string;
   niche: string;
-  /** como o nicho aparece na mensagem do WhatsApp */
+  /** como o nicho aparece em textos */
   nicheMsg: string;
   what: string;
   bg: string;

@@ -1,5 +1,5 @@
 
-import { waDemo, type Exemplo } from '@/lib/exemplos';
+import { COMPRAR_PAGINA, type Exemplo } from '@/lib/exemplos';
 import '@/app/demo.css';
 
 /** Faixa fixa que identifica a página como demonstração da PC Pages (marca fictícia). */
@@ -11,7 +11,7 @@ export function DemoBar({ ex }: { ex: Exemplo }) {
         <b>PC Pages</b>
       </a>
       <span className="demobar-txt">Página de exemplo para <b>{ex.niche.toLowerCase()}</b>. A marca {ex.brand} é fictícia.</span>
-      <a className="demobar-cta" href={waDemo(ex.nicheMsg)} target="_blank" rel="noopener noreferrer" data-track={`whatsapp-exemplo-${ex.slug}-barra`}>Quero uma assim</a>
+      <a className="demobar-cta" href={COMPRAR_PAGINA} target="_blank" rel="noopener noreferrer" data-track={`checkout-exemplo-${ex.slug}-barra`}>Quero uma assim</a>
     </div>
   );
 }
@@ -22,7 +22,7 @@ export function DemoFoot({ ex }: { ex: Exemplo }) {
     <div className="demofoot">
       <p><b>{ex.brand}</b> é uma marca fictícia, criada pela PC Pages para mostrar como seria uma página de vendas para {ex.niche.toLowerCase()}. Nomes, depoimentos, números e endereços são ilustrativos.</p>
       <div className="demofoot-actions">
-        <a href={waDemo(ex.nicheMsg)} target="_blank" rel="noopener noreferrer" data-track={`whatsapp-exemplo-${ex.slug}-rodape`}>Quero uma página assim</a>
+        <a href={COMPRAR_PAGINA} target="_blank" rel="noopener noreferrer" data-track={`checkout-exemplo-${ex.slug}-rodape`}>Quero uma página assim</a>
         <a href="https://pc-pages.vercel.app/#exemplos">Ver outros exemplos</a>
       </div>
     </div>
